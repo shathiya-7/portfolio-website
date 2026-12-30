@@ -55,12 +55,12 @@ const skillGroups = [
   {
     title: "Cybersecurity",
     skills: [
-      "Penetration Testing",
-      "Vulnerability Assessment",
-      "Web Security",
-      "Privilege Escalation",
-      "Linux / Windows Security",
-      "Network Enumeration",
+      "Web Exploitation",
+      "OSINT",
+      "Reverse Engineering",
+      "Binary Exploitation",
+      "Forensics",
+      "Cryptography",
     ],
   },
   {
