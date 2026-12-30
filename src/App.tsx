@@ -484,7 +484,7 @@ export default function App() {
   const navItems = [
     ["About", "#intro"],
     ["Projects", "#projects"],
-    ["Toolbox", "#skills"],
+    ["Arsenal", "#skills"],
     ["Experience", "#experience"],
     ["Contact", "#contact"],
   ]
@@ -712,7 +712,7 @@ export default function App() {
           <SectionHeading
             index="02"
             kicker="Skills & systems"
-            title="MY CURRENT TOOLBOX."
+            title="MY CURRENT ARSENAL."
           />
           <div className="skills-layout">
             <motion.div className="skills-intro" {...reveal}>
